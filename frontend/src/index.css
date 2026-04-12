@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* Custom high-contrast utilities to complement Tailwind */
+.contrast-border {
+  border: 3px solid #000000;
+}
+
+.contrast-shadow {
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+.text-focus {
+  color: #000000;
+  font-weight: 800;
+}
+
+/* Large touch targets for accessibility */
+button, .btn {
+  min-height: 48px;
+  min-width: 48px;
+}
